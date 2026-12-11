@@ -2,6 +2,8 @@
 
 **Portfolio project for Fasal Rahman P** | Python · Gemini API · OCR · Pydantic · SQLite · Streamlit · FastAPI
 
+[![Tests](https://github.com/FasalRahman46/Ai-Document-Processing/actions/workflows/tests.yml/badge.svg)](https://github.com/FasalRahman46/Ai-Document-Processing/actions/workflows/tests.yml)
+
 DocIntel converts invoices, receipts and purchase orders into structured records, checks their financial consistency, requires a reviewer to compare the result with the original, and exports approved records. It is a local portfolio prototype, not a production financial or tax compliance system.
 
 ## Architecture
@@ -29,7 +31,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-Open http://localhost:8501. For macOS/Linux use `python3 -m venv .venv` and `.venv/bin/python`. The samples are synthetic and reproducible using the sample generator. A DejaVu Sans or Arial font is needed for the image sample.
+Open http://localhost:8501. For macOS/Linux use `python3 -m venv .venv` and `.venv/bin/python`. Eight synthetic samples are included and can be regenerated using the sample generator; regeneration is optional after cloning. A DejaVu Sans or Arial font is needed for the image sample.
 
 ### Try the application (no API key needed)
 
@@ -63,7 +65,7 @@ Open http://localhost:8501. For macOS/Linux use `python3 -m venv .venv` and `.ve
 .\.venv\Scripts\python.exe evaluate.py
 ```
 
-The prepared project reported 16 passed tests and 8/8 expected validation outcomes on December 11, 2026. See [the evaluation report](outputs/evaluation.json). These are synthetic fixture results, not real-world accuracy or Gemini extraction accuracy. The GitHub Actions workflow repeats the tests and evaluation with Tesseract installed. OCR tests skip without the Tesseract executable on PATH; the evaluation requires OCR.
+Verified on December 11, 2026: **16/16 automated tests passed** in the local environment and in [GitHub Actions](https://github.com/FasalRahman46/Ai-Document-Processing/actions/runs/48781035445); **8/8 synthetic validation outcomes matched expectations**. See [the evaluation report](outputs/evaluation.json). These are synthetic fixture results, not real-world accuracy or Gemini extraction accuracy. The GitHub Actions workflow repeats the tests and evaluation with Tesseract installed. OCR tests skip without the Tesseract executable on PATH; the evaluation requires OCR.
 
 ## Optional OCR
 
