@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+outputs/*
+!outputs/evaluation.json
+private_documents/
+uploads/

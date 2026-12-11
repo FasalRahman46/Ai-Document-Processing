@@ -1,0 +1,70 @@
+{
+  "evaluated": 8,
+  "passed": 8,
+  "results": [
+    {
+      "file": "01_invoice_valid.pdf",
+      "expected_ready": true,
+      "actual_ready": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "file": "02_receipt_valid.pdf",
+      "expected_ready": true,
+      "actual_ready": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "file": "03_purchase_order.pdf",
+      "expected_ready": true,
+      "actual_ready": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "file": "04_bad_total.pdf",
+      "expected_ready": false,
+      "actual_ready": false,
+      "passed": true,
+      "issues": [
+        "Subtotal + VAT does not equal total"
+      ]
+    },
+    {
+      "file": "05_missing_currency.pdf",
+      "expected_ready": false,
+      "actual_ready": false,
+      "passed": true,
+      "issues": [
+        "Missing currency"
+      ]
+    },
+    {
+      "file": "06_suspicious.pdf",
+      "expected_ready": false,
+      "actual_ready": false,
+      "passed": true,
+      "issues": [
+        "Suspicious instruction detected; reject and investigate source"
+      ]
+    },
+    {
+      "file": "07_unsupported_currency.pdf",
+      "expected_ready": false,
+      "actual_ready": false,
+      "passed": true,
+      "issues": [
+        "Unsupported currency"
+      ]
+    },
+    {
+      "file": "08_scanned_receipt.png",
+      "expected_ready": true,
+      "actual_ready": true,
+      "passed": true,
+      "issues": []
+    }
+  ]
+}
